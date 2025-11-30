@@ -166,17 +166,17 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 | Item Name | ID | Description | Image |
 |-----------|-----|-------------|-------|
-| **Bow of El Dorado** | `bow_of_el_dorado` | Golden legendary bow | ![](IMG) |
-| **Explosive Bow** | `explosive_bow` | Arrows explode on impact (6 arrows) | ![](IMG) |
-| **Fireball** | `fireball` | Throwable fire charge (8 count) | ![](IMG) |
-| **Melon Launcher** | `melon_launcher` | Launches exploding melons (8 count) | ![](IMG) |
-| **Mob Bow** | `mob_bow` | Spawns mobs on hit (21 arrows) | ![](IMG) |
-| **One Punch Bow** | `one_punch_bow` | Extreme knockback bow (21 arrows) | ![](IMG) |
-| **Paintball** | `paintball` | Fires snowballs (4 stacks included) | ![](IMG) |
-| **Piglet Bazooka** | `piglet_bazooka` | Launches explosive piglets (3 count) | ![](IMG) |
-| **Shotgun** | `shotgun` | Multi-arrow spread bow (21 arrows) | ![](IMG) |
-| **Nuclear Launch Pad** | `nuclear_launch_pad` | Massive explosion launcher | ![](IMG) |
-| **Magic Toy Stick** | `magic_toy_stick` | Magical projectile wand | ![](IMG) |
+| **Bow of El Dorado** | `bow_of_el_dorado` | Golden legendary bow | ![](https://imgur.com/GCfnLuF.png) |
+| **Explosive Bow** | `explosive_bow` | Arrows explode on impact (6 arrows) | ![](https://imgur.com/q3ILQt1.png) |
+| **Fireball** | `fireball` | Throwable fire charge (8 count) | ![](https://imgur.com/M8WBDPq.png) |
+| **Melon Launcher** | `melon_launcher` | Launches exploding melons (8 count) | ![](https://imgur.com/NkPt0Pj.png) |
+| **Mob Bow** | `mob_bow` | Spawns mobs on hit (21 arrows) | ![](https://imgur.com/zLUw3cA.png) |
+| **One Punch Bow** | `one_punch_bow` | Extreme knockback bow (21 arrows) | ![](https://imgur.com/d5D0jkU.png) |
+| **Paintball** | `paintball` | Fires snowballs (4 stacks included) | ![](https://imgur.com/hEYsgvq.png) |
+| **Piglet Bazooka** | `piglet_bazooka` | Launches explosive piglets (3 count) | ![](https://imgur.com/aC5ifvC.png) |
+| **Shotgun** | `shotgun` | Multi-arrow spread bow (21 arrows) | ![](https://imgur.com/SjcJoNe.png) |
+| **Nuclear Launch Pad** | `nuclear_launch_pad` | Massive explosion launcher | ![](https://imgur.com/qI3MxN5.png) |
+| **Magic Toy Stick** | `magic_toy_stick` | Magical projectile wand | ![](https://imgur.com/LKUo7jq.png) |
 
 ---
 
@@ -186,41 +186,41 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 | Item Name | ID | Special Ability | Image |
 |-----------|-----|-----------------|-------|
-| **Exodus** | `exodus` | Escape helmet | ![](IMG) |
-| **Frog Helmet** | `frog_helmet` | Jump boost | ![](IMG) |
-| **Hot Head** | `hot_head` | Fire resistance | ![](IMG) |
-| **Jukebox Helmet** | `jukebox_helmet` | Music effects | ![](IMG) |
-| **Helmet of El Dorado** | `helmet_of_el_dorado` | Golden protection | ![](IMG) |
-| **Disco Hairdo** | `disco_hairdo` | Party effects | ![](IMG) |
+| **Exodus** | `exodus` | Escape helmet | ![](https://imgur.com/OKtUjGA.png) |
+| **Frog Helmet** | `frog_helmet` | Jump boost | ![](https://imgur.com/xwmLuAL.png) |
+| **Hot Head** | `hot_head` | Fire resistance | ![](https://imgur.com/lyRGo4V.png) |
+| **Jukebox Helmet** | `jukebox_helmet` | Music effects | ![](https://imgur.com/L05q8Us.png) |
+| **Helmet of El Dorado** | `helmet_of_el_dorado` | Golden protection | ![](https://imgur.com/1t0UumX.png) |
+| **Disco Hairdo** | `disco_hairdo` | Party effects | ![](https://imgur.com/HcMSZU9.png) |
 
 #### Chestplates
 
 | Item Name | ID | Special Ability | Image |
 |-----------|-----|-----------------|-------|
-| **Greaser Jacket** | `greaser_jacket` | Slippery defense | ![](IMG) |
-| **Rage Armor** | `rage_armor` | Damage boost when hit | ![](IMG) |
-| **Chestplate of El Dorado** | `chestplate_of_el_dorado` | Golden torso protection | ![](IMG) |
-| **Disco Turtleneck** | `disco_turtleneck` | Groovy protection | ![](IMG) |
+| **Greaser Jacket** | `greaser_jacket` | Slippery defense | ![](https://imgur.com/UwVVa3s.png) |
+| **Rage Armor** | `rage_armor` | Damage boost when hit | ![](https://imgur.com/sL7Kbej.png) |
+| **Chestplate of El Dorado** | `chestplate_of_el_dorado` | Golden torso protection | ![](https://imgur.com/wIIjHKF.png) |
+| **Disco Turtleneck** | `disco_turtleneck` | Groovy protection | ![](https://imgur.com/0P38oZp.png) |
 
 #### Leggings
 
 | Item Name | ID | Special Ability | Image |
 |-----------|-----|-----------------|-------|
-| **Chilly Pants** | `chilly_pants` | Cold resistance | ![](IMG) |
+| **Chilly Pants** | `chilly_pants` | Cold resistance | ![](https://imgur.com/BaNm9Ta.png) |
 | **Cute Pants** | `cute_pants` | Adorable defense | ![](IMG) |
-| **Leggings of El Dorado** | `leggings_of_el_dorado` | Golden leg protection | ![](IMG) |
-| **Disco Pants** | `disco_pants` | Dance while fighting | ![](IMG) |
+| **Leggings of El Dorado** | `leggings_of_el_dorado` | Golden leg protection | ![](https://imgur.com/JBinve3.png) |
+| **Disco Pants** | `disco_pants` | Dance while fighting | ![](https://imgur.com/3yOJVzs.png) |
 
 #### Boots
 
 | Item Name | ID | Special Ability | Image |
 |-----------|-----|-----------------|-------|
-| **Boots of El Dorado** | `boots_of_el_dorado` | Golden foot protection | ![](IMG) |
-| **Manitou Boots** | `manitou_boots` | Spirit walker boots | ![](IMG) |
-| **Spring Boots** | `spring_boots` | High jump ability | ![](IMG) |
-| **Speedster Boots** | `speedster_boots` | Permanent speed boost | ![](IMG) |
-| **Splatcraft Boots** | `splatcraft_boots` | Ink trail boots | ![](IMG) |
-| **Disco Slippers** | `disco_slippers` | Funky footwear | ![](IMG) |
+| **Boots of El Dorado** | `boots_of_el_dorado` | Golden foot protection | ![](https://imgur.com/zafXkNA.png) |
+| **Manitou Boots** | `manitou_boots` | Spirit walker boots | ![](https://imgur.com/WMEaWM2.png) |
+| **Spring Boots** | `spring_boots` | High jump ability | ![](https://imgur.com/yTfp22E.png) |
+| **Speedster Boots** | `speedster_boots` | Permanent speed boost | ![](https://imgur.com/LXc0Yo3.png) |
+| **Splatcraft Boots** | `splatcraft_boots` | Ink trail boots | ![](https://imgur.com/KciaQQV.png) |
+| **Disco Slippers** | `disco_slippers` | Funky footwear | ![](https://imgur.com/wW34Lee.png) |
 
 ---
 
@@ -230,38 +230,38 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 | Item Name | ID | Description | Amount | Image |
 |-----------|-----|-------------|--------|-------|
-| **Bridge Egg** | `bridge_egg` | Creates instant bridge | 4 | ![](IMG) |
-| **Ender Teleport** | `ender_teleport` | Teleportation pearl | 3 | ![](IMG) |
-| **Instant Wall** | `instant_wall` | Spawns protective wall | 2 | ![](IMG) |
-| **Jackhammer** | `jackhammer` | Fast block breaker | 1 | ![](IMG) |
-| **Mimic** | `mimic` | Disguise item | 1 | ![](IMG) |
-| **Mystery Egg** | `mystery_egg` | Random mob spawn | 3 | ![](IMG) |
-| **Rush Pearl** | `rush_pearl` | Speed boost pearl | 1 | ![](IMG) |
-| **Silverfish Egg** | `silverfish_egg` | Spawn silverfish swarm | 8 | ![](IMG) |
-| **Super Dice** | `super_dice` | Random effect dice | 1 | ![](IMG) |
-| **The Devil's Contract** | `the_devils_contract` | Risk/reward item | 1 | ![](IMG) |
-| **Throwable TNT** | `throwable_tnt` | Instant TNT throw | 2 | ![](IMG) |
-| **TNT Launch Pad** | `tnt_launch_pad` | Explosion launcher | 1 | ![](IMG) |
-| **Void Charm** | `void_charm` | Void death protection | 1 | ![](IMG) |
-| **Water Balloon** | `water_balloon` | Throwable water | 8 | ![](IMG) |
+| **Bridge Egg** | `bridge_egg` | Creates instant bridge | 4 | ![](https://imgur.com/Tv9cpXe.png) |
+| **Ender Teleport** | `ender_teleport` | Teleportation pearl | 3 | ![](https://imgur.com/IdIGyDt.png) |
+| **Instant Wall** | `instant_wall` | Spawns protective wall | 2 | ![](https://imgur.com/0cpdhJ2.png) |
+| **Jackhammer** | `jackhammer` | Fast block breaker | 1 | ![](https://imgur.com/bbuoE2k.png) |
+| **Mimic** | `mimic` | Disguise item | 1 | ![](https://imgur.com/FdwS1kd.png) |
+| **Mystery Egg** | `mystery_egg` | Random mob spawn | 3 | ![](https://imgur.com/4KMIXWf.png) |
+| **Rush Pearl** | `rush_pearl` | Speed boost pearl | 1 | ![](https://imgur.com/eWwYRiT.png) |
+| **Silverfish Egg** | `silverfish_egg` | Spawn silverfish swarm | 8 | ![](https://imgur.com/ZATmnvD.png) |
+| **Super Dice** | `super_dice` | Random effect dice | 1 | ![](https://imgur.com/ugIVROR.png) |
+| **The Devil's Contract** | `the_devils_contract` | Risk/reward item | 1 | ![](https://imgur.com/0ACXcki.png) |
+| **Throwable TNT** | `throwable_tnt` | Instant TNT throw | 2 | ![](https://imgur.com/0pYpp7t.png) |
+| **TNT Launch Pad** | `tnt_launch_pad` | Explosion launcher | 1 | ![](https://imgur.com/XIsOrry.png) |
+| **Void Charm** | `void_charm` | Void death protection | 1 | ![](https://imgur.com/HB732wi.png) |
+| **Water Balloon** | `water_balloon` | Throwable water | 8 | ![](https://imgur.com/IVum1Ie.png) |
 
 #### Power-Ups
 
 | Item Name | ID | Description | Image |
 |-----------|-----|-------------|-------|
-| **Cornucopia** | `cornucopia` | Fills inventory with food | ![](IMG) |
-| **Super Star** | `super_star` | Temporary invincibility | ![](IMG) |
-| **One Up Mushroom** | `one_up_mushroom` | Extra life | ![](IMG) |
-| **Upgrade Book** | `upgrade_book` | Upgrades held item | ![](IMG) |
+| **Cornucopia** | `cornucopia` | Fills inventory with food | ![](https://imgur.com/v0eanUi.png) |
+| **Super Star** | `super_star` | Temporary invincibility | ![](https://imgur.com/HlgbzTL.png) |
+| **One Up Mushroom** | `one_up_mushroom` | Extra life | ![](https://imgur.com/EOqAiAf.png) |
+| **Upgrade Book** | `upgrade_book` | Upgrades held item | ![](https://imgur.com/WuZUN3L.png) |
 
 #### Food Items
 
 | Item Name | ID | Description | Image |
 |-----------|-----|-------------|-------|
-| **Mystery Meat** | `mystery_meat` | Unknown food effects | ![](IMG) |
-| **Vomit Bagel** | `vomit_bagel` | Makes you sick | ![](IMG) |
-| **Frog Potion** | `frog_potion` | Transform into frog | ![](IMG) |
-| **Hot Potato** | `hot_potato` | Pass it before explosion! | ![](IMG) |
+| **Mystery Meat** | `mystery_meat` | Unknown food effects | ![](https://imgur.com/YVLt1qc.png) |
+| **Vomit Bagel** | `vomit_bagel` | Makes you sick | ![](https://imgur.com/XjHm6Nk.png) |
+| **Frog Potion** | `frog_potion` | Transform into frog | ![](https://imgur.com/JRF4Mze.png) |
+| **Hot Potato** | `hot_potato` | Pass it before explosion! | ![](https://imgur.com/8WFYTui.png) |
 
 ---
 
