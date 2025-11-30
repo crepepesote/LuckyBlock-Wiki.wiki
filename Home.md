@@ -135,15 +135,13 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-## 🎨 Custom Items GUI
+## ⚔️ Custom Items
+
+### 📦 Items GUI Preview
 
 ![Items GUI](https://github.com/user-attachments/assets/9acd641c-c5b5-49e0-848f-bad2dd9a9394)
 
-Access all custom items with `/lb item` command!
-
----
-
-## ⚔️ Custom Items
+*Access all custom items with `/lb item` command!*
 
 ### 🗡️ Weapons (28 Items)
 
@@ -151,22 +149,22 @@ Access all custom items with `/lb item` command!
 
 | Item Name | ID | Description | Preview |
 |-----------|-----|-------------|---------|
-| **Andúril** | `anduril` | Legendary sword with high damage | ![](https://github.com/user-attachments/assets/b41a1168-5437-4d87-b109-c3cf4c11c878) |
-| **Angel of Death Sword** | `angel_of_death_sword` | Powerful dark blade | ![](https://github.com/user-attachments/assets/bc92438b-73d6-41a3-80fc-d4fb2ef11d8b) |
-| **Axe of Perun** | `axe_of_perun` | Mythical axe with thunder powers | ![](https://github.com/user-attachments/assets/bf28530f-f56a-41a8-8d66-02dbfa5e526f) |
-| **Berserker Rock** | `berserker_rock` | Throwable heavy stone | ![](https://github.com/user-attachments/assets/dbdbaa48-d360-4a38-a784-178a5cc6832d) |
-| **Carrot Corrupter** | `carrot_corrupter` | Corrupts enemies with carrots | ![](https://github.com/user-attachments/assets/9533df86-8579-480e-9932-f6f29a3deb7d) |
-| **Golden Zombie Sword** | `golden_zombie_sword` | Summons zombie minions | ![](https://github.com/user-attachments/assets/e797222c-7cf6-493b-a807-7381c54dadcc) |
-| **Jedi Force** | `jedi_force` | Force-push enemies away | ![](https://github.com/user-attachments/assets/2d788a6d-f093-402b-b3a0-296cb6cc26e9) |
-| **King's Rod** | `kings_rod` | Fishing rod with special abilities | ![](https://github.com/user-attachments/assets/5444ece3-a12c-457b-867d-851a9ff4ce8b) |
-| **Knockback Slimeball** | `knockback_slimeball` | Throwable extreme knockback | ![](https://github.com/user-attachments/assets/80432105-f7cd-4bc7-8064-9eccb83859a1) |
-| **One Pound Fish** | `one_pound_fish` | Slap enemies with fish | ![](https://github.com/user-attachments/assets/c7ceaa65-0726-4aca-8d6b-e4315d68ad7a) |
-| **Pigman Sword** | `pigman_sword` | Fiery pigman blade | ![](https://github.com/user-attachments/assets/54638022-e552-42a3-bb49-4468025cafb7) |
-| **Reaper Scythe** | `reaper_scythe` | Death's harvesting tool | ![](https://github.com/user-attachments/assets/eaedf0a3-9c55-4b13-abac-82e830a53f09) |
-| **Self Attacking Sword** | `self_attacking_sword` | Attacks automatically | ![](https://github.com/user-attachments/assets/fce08571-97b1-4995-854c-c0fd4b245cf4) |
-| **Sword of Justice** | `sword_of_justice` | Holy blade of justice | ![](https://github.com/user-attachments/assets/2f211ed3-f208-4476-97ea-c5ab599d29fa) |
-| **The Spoon** | `the_spoon` | Surprisingly deadly utensil | ![](https://github.com/user-attachments/assets/277b80a2-2cad-418b-a5c1-14d5085f92b7) |
-| **The Stick** | `the_stick` | Simple but effective | ![](https://github.com/user-attachments/assets/24daa155-9f2b-4c56-9af5-204a1ce3f0f7) |
+| **Andúril** | `anduril` | Legendary sword with high damage | ![Andúril](https://github.com/user-attachments/assets/b41a1168-5437-4d87-b109-c3cf4c11c878) |
+| **Angel of Death Sword** | `angel_of_death_sword` | Powerful dark blade | ![Angel of Death](https://github.com/user-attachments/assets/bc92438b-73d6-41a3-80fc-d4fb2ef11d8b) |
+| **Axe of Perun** | `axe_of_perun` | Mythical axe with thunder powers | ![Axe of Perun](https://github.com/user-attachments/assets/bf28530f-f56a-41a8-8d66-02dbfa5e526f) |
+| **Berserker Rock** | `berserker_rock` | Throwable heavy stone | ![Berserker Rock](https://github.com/user-attachments/assets/dbdbaa48-d360-4a38-a784-178a5cc6832d) |
+| **Carrot Corrupter** | `carrot_corrupter` | Corrupts enemies with carrots | ![Carrot Corrupter](https://github.com/user-attachments/assets/9533df86-8579-480e-9932-f6f29a3deb7d) |
+| **Golden Zombie Sword** | `golden_zombie_sword` | Summons zombie minions | ![Golden Zombie Sword](https://github.com/user-attachments/assets/e797222c-7cf6-493b-a807-7381c54dadcc) |
+| **Jedi Force** | `jedi_force` | Force-push enemies away | ![Jedi Force](https://github.com/user-attachments/assets/2d788a6d-f093-402b-b3a0-296cb6cc26e9) |
+| **King's Rod** | `kings_rod` | Fishing rod with special abilities | ![King's Rod](https://github.com/user-attachments/assets/5444ece3-a12c-457b-867d-851a9ff4ce8b) |
+| **Knockback Slimeball** | `knockback_slimeball` | Throwable extreme knockback | ![Knockback Slimeball](https://github.com/user-attachments/assets/80432105-f7cd-4bc7-8064-9eccb83859a1) |
+| **One Pound Fish** | `one_pound_fish` | Slap enemies with fish | ![One Pound Fish](https://github.com/user-attachments/assets/c7ceaa65-0726-4aca-8d6b-e4315d68ad7a) |
+| **Pigman Sword** | `pigman_sword` | Fiery pigman blade | ![Pigman Sword](https://github.com/user-attachments/assets/54638022-e552-42a3-bb49-4468025cafb7) |
+| **Reaper Scythe** | `reaper_scythe` | Death's harvesting tool | ![Reaper Scythe](https://github.com/user-attachments/assets/eaedf0a3-9c55-4b13-abac-82e830a53f09) |
+| **Self Attacking Sword** | `self_attacking_sword` | Attacks automatically | ![Self Attacking Sword](https://github.com/user-attachments/assets/fce08571-97b1-4995-854c-c0fd4b245cf4) |
+| **Sword of Justice** | `sword_of_justice` | Holy blade of justice | ![Sword of Justice](https://github.com/user-attachments/assets/2f211ed3-f208-4476-97ea-c5ab599d29fa) |
+| **The Spoon** | `the_spoon` | Surprisingly deadly utensil | ![The Spoon](https://github.com/user-attachments/assets/277b80a2-2cad-418b-a5c1-14d5085f92b7) |
+| **The Stick** | `the_stick` | Simple but effective | ![The Stick](https://github.com/user-attachments/assets/24daa155-9f2b-4c56-9af5-204a1ce3f0f7) |
 | **Unreliable Sword** | `unreliable_sword` | Random damage output | *Add image* |
 
 #### Ranged Weapons
