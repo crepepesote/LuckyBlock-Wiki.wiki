@@ -58,12 +58,12 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ### Gallery of All Lucky Blocks
 
-![Lucky Block 1](https://github.com/user-attachments/assets/b4d8d41c-0ce2-4676-983d-30386beb9c82)
-![Lucky Block 2](https://github.com/user-attachments/assets/dcf1ec68-50ba-41db-be5f-4637061847c6)
-![Lucky Block 3](https://github.com/user-attachments/assets/c3e7b5fa-a6cb-4912-9133-a7491c908e14)
-![Lucky Block 4](https://github.com/user-attachments/assets/9764ea55-93da-40d0-b805-821e2ac9f8c9)
-![Lucky Block 5](https://github.com/user-attachments/assets/3a683986-35c3-4ac7-aab3-2536160d8fee)
-![Lucky Block 6](https://github.com/user-attachments/assets/37957c14-318d-4224-8af6-52fbdfceba77)
+![Yellow Lucky Block](https://github.com/user-attachments/assets/b4d8d41c-0ce2-4676-983d-30386beb9c82)
+![Red Lucky Block](https://github.com/user-attachments/assets/dcf1ec68-50ba-41db-be5f-4637061847c6)
+![Green Lucky Block](https://github.com/user-attachments/assets/c3e7b5fa-a6cb-4912-9133-a7491c908e14)
+![Blue Lucky Block](https://github.com/user-attachments/assets/9764ea55-93da-40d0-b805-821e2ac9f8c9)
+![Orange Lucky Block](https://github.com/user-attachments/assets/3a683986-35c3-4ac7-aab3-2536160d8fee)
+![Cyan Lucky Block](https://github.com/user-attachments/assets/37957c14-318d-4224-8af6-52fbdfceba77)
 
 ---
 
