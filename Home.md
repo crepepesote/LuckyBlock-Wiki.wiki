@@ -512,9 +512,8 @@ All Lucky Blocks use texture-based UUID generation to ensure proper stacking in 
 ## Support
 
 For support, feature requests, or bug reports:
-- **Discord:** [Your Discord]
-- **Email:** [Your Email]
-- **SpigotMC:** [Your Resource Page]
+- **Discord:** crepe777
+- **Email:** crepe777@gmail.com
 
 ---
 
@@ -532,9 +531,8 @@ This plugin is **private commercial software**. All rights reserved.
 
 ## Credits
 
-**Developer:** Crepe  
+**Developer:** crepe777
 **Inspired by:** Hypixel SkyWars Lucky Blocks  
-**Special Thanks:** Beta testers and supporters
 
 ---
 
