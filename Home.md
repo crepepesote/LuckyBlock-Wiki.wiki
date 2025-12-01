@@ -1,12 +1,12 @@
-# 🎲 Lucky Blocks SkyWars - Complete Wiki
+# Lucky Blocks SkyWars - Complete Wiki
 
 > **Version:** 1.0  
 > **Compatibility:** Minecraft 1.8 - 1.21+  
-> **Author:** Crepe
+> **Author:** crepe777 >:3
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 - [Overview](#overview)
 - [Commands](#commands)
 - [Lucky Block Types](#lucky-block-types)
@@ -20,7 +20,7 @@
 
 ---
 
-## 🎮 Overview
+## Overview
 
 Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 different Lucky Block types**, each with unique reward pools and probabilities.
 
@@ -34,7 +34,7 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-## 🎯 Commands
+## Commands
 
 ### Main Command: `/lb`
 
@@ -54,9 +54,9 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-## 🎲 Lucky Block Types
+## Lucky Block Types
 
-### 🟡 Yellow - Amazing Lucky Block
+### Yellow - Amazing Lucky Block
 **Description:** Balanced rewards with good items and events
 
 **Reward Distribution:**
@@ -68,7 +68,7 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-### 🔴 Red - Weaponry Lucky Block
+### Red - Weaponry Lucky Block
 **Description:** Focuses on weapons and combat items
 
 **Reward Distribution:**
@@ -84,7 +84,7 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-### 🟢 Green - Insane Lucky Block
+### Green - Insane Lucky Block
 **Description:** Chaotic rewards with high event chance
 
 **Reward Distribution:**
@@ -96,7 +96,7 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-### 🔵 Blue - Guardian Lucky Block
+### Blue - Guardian Lucky Block
 **Description:** Defensive focused rewards
 
 **Reward Distribution:**
@@ -108,7 +108,7 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-### 🟠 Orange - Wild Lucky Block
+### Orange - Wild Lucky Block
 **Description:** Unpredictable mix of everything
 
 **Reward Distribution:**
@@ -120,7 +120,7 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-### 🔵 Cyan - Global Effects Lucky Block
+### Cyan - Global Effects Lucky Block
 **Description:** Activates server-wide rule changes
 
 **Effects (affects ALL players):**
@@ -136,9 +136,9 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-## ⚔️ Custom Items
+## Custom Items
 
-### 🗡️ Weapons (28 Items)
+### Weapons (28 Items)
 
 #### Melee Weapons
 
@@ -180,7 +180,7 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-### 🛡️ Armor Sets (24 Items)
+### Armor Sets (24 Items)
 
 #### Helmets
 
@@ -224,7 +224,7 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-### 🎁 Special Items (22 Items)
+### Special Items (22 Items)
 
 #### Utility Items
 
@@ -265,107 +265,107 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-## 🎪 Events (35 Total)
+## Events (35 Total)
 
-### 🌧️ Environmental Events
+### Environmental Events
 
-| Event Name | ID | Description | GIF |
-|------------|-----|-------------|-----|
-| **Arrow Rain** | `arrow_rain` | Arrows fall from sky | ![](GIF) |
-| **Cocoa Volcano** | `cocoa_volcano` | Erupts cocoa beans | ![](GIF) |
-| **Desert** | `desert` | Creates sand terrain | ![](GIF) |
-| **Egg Rain** | `egg_rain` | Eggs fall from above | ![](GIF) |
-| **Soul Sand** | `soul_sand` | Spawns soul sand trap | ![](GIF) |
-| **Water Pool** | `water_pool` | Creates water area | ![](GIF) |
-| **Void Drill** | `void_drill` | Drills hole to void | ![](GIF) |
-
----
-
-### 🏗️ Structure Events
-
-| Event Name | ID | Description | GIF |
-|------------|-----|-------------|-----|
-| **Beacon** | `beacon` | Spawns beacon tower | ![](GIF) |
-| **Iron Tower** | `iron_tower` | Creates iron block tower | ![](GIF) |
-| **Pig Tower** | `pig_tower` | Spawns pig tower | ![](GIF) |
-| **TNT Tower** | `tnt_tower` | Explosive tower spawn | ![](GIF) |
-| **Lucky Chest** | `lucky_chest` | Spawns chest with 2-5 Lucky Blocks (excludes Cyan type) | ![](GIF) |
+| Event Name | ID | Description |
+|------------|-----|-------------|
+| **Arrow Rain** | `arrow_rain` | Arrows fall from sky |
+| **Cocoa Volcano** | `cocoa_volcano` | Erupts cocoa beans |
+| **Desert** | `desert` | Creates sand terrain |
+| **Egg Rain** | `egg_rain` | Eggs fall from above |
+| **Soul Sand** | `soul_sand` | Spawns soul sand trap |
+| **Water Pool** | `water_pool` | Creates water area |
+| **Void Drill** | `void_drill` | Drills hole to void |
 
 ---
 
-### 🎆 Visual/Audio Events
+### Structure Events
 
-| Event Name | ID | Description | GIF |
-|------------|-----|-------------|-----|
-| **Disco Party** | `disco_party` | Lights and music | ![](GIF) |
-| **Firework Show** | `firework_show` | Beautiful fireworks | ![](GIF) |
-| **Jukebox Trap** | `jukebox_trap` | Annoying music loop | ![](GIF) |
-
----
-
-### 💥 Explosive Events
-
-| Event Name | ID | Description | GIF |
-|------------|-----|-------------|-----|
-| **Kaboom** | `kaboom` | Big explosion | ![](GIF) |
-| **Exploding Sheep** | `exploding_sheep` | Sheep that explode | ![](GIF) |
+| Event Name | ID | Description |
+|------------|-----|-------------|
+| **Beacon** | `beacon` | Spawns beacon tower |
+| **Iron Tower** | `iron_tower` | Creates iron block tower |
+| **Pig Tower** | `pig_tower` | Spawns pig tower |
+| **TNT Tower** | `tnt_tower` | Explosive tower spawn |
+| **Lucky Chest** | `lucky_chest` | Spawns chest with 2-5 Lucky Blocks (excludes Cyan type) |
 
 ---
 
-### 👤 Player Effect Events
+### Visual/Audio Events
 
-| Event Name | ID | Description | GIF |
-|------------|-----|-------------|-----|
-| **Golden Child** | `golden_child` | Temporary gold armor | ![](GIF) |
-| **Golden Knight** | `golden_knight` | Full gold set spawn | ![](GIF) |
-| **Ninja Mode** | `ninja_mode` | Stealth abilities | ![](GIF) |
-| **Stasis** | `stasis` | Freeze in place | ![](GIF) |
-| **Swap** | `swap` | Teleport to random player | ![](GIF) |
-| **Teleport** | `teleport` | Random teleportation | ![](GIF) |
-| **Ghosts** | `ghosts` | Invisible enemies | ![](GIF) |
+| Event Name | ID | Description |
+|------------|-----|-------------|
+| **Disco Party** | `disco_party` | Lights and music |
+| **Firework Show** | `firework_show` | Beautiful fireworks |
+| **Jukebox Trap** | `jukebox_trap` | Annoying music loop |
 
 ---
 
-### ❤️ Health Events
+### Explosive Events
 
-| Event Name | ID | Description | GIF |
-|------------|-----|-------------|-----|
-| **Golden Health** | `golden_health` | Grants absorption hearts | ![](GIF) |
-| **Extra Hearts** | `extra_hearts` | +4 permanent hearts | ![](GIF) |
-
----
-
-### 🐾 Mob Spawn Events
-
-| Event Name | ID | Description | GIF |
-|------------|-----|-------------|-----|
-| **Big Slime** | `big_slime` | Spawns large slime | ![](GIF) |
-| **Splitter Slime** | `splitter_slime` | Slime that splits | ![](GIF) |
-| **Random Sheep** | `random_sheep` | Colorful sheep spawn | ![](GIF) |
-| **Rideable Blaze** | `rideable_blaze` | Mount a blaze | ![](GIF) |
-| **Spawn Horse** | `spawn_horse` | Summons rideable horse | ![](GIF) |
-| **Spawn Wolf** | `spawn_wolf` | Tamed wolf appears | ![](GIF) |
-| **Wolf Pack** | `wolf_pack` | Multiple wolves | ![](GIF) |
-| **Villager Squad** | `villager_squad` | Villager allies | ![](GIF) |
-| **Zombie Squad** | `zombie_squad` | Hostile zombie group | ![](GIF) |
+| Event Name | ID | Description |
+|------------|-----|-------------|
+| **Kaboom** | `kaboom` | Big explosion |
+| **Exploding Sheep** | `exploding_sheep` | Sheep that explode |
 
 ---
 
-### 🌍 Global Rule Events (Cyan Lucky Block Only)
+### Player Effect Events
 
-| Event Name | ID | Description | Duration | GIF |
-|------------|-----|-------------|----------|-----|
-| **Creeper Infestation** | `creeper_infestation_rule` | Creepers spawn everywhere | Server-wide | ![](GIF) |
-| **Double Jump Boost** | `double_jump_boost` | All players can double jump | Server-wide | ![](GIF) |
-| **Projectile Boost** | `projectile_boost_rule` | Enhanced projectile speed | Server-wide | ![](GIF) |
-| **Speed Rule** | `speed_rule` | Everyone gets speed | Server-wide | ![](GIF) |
-| **Triple Health** | `triple_health_rule` | 3x max health | Server-wide | ![](GIF) |
+| Event Name | ID | Description |
+|------------|-----|-------------|
+| **Golden Child** | `golden_child` | Temporary gold armor |
+| **Golden Knight** | `golden_knight` | Full gold set spawn |
+| **Ninja Mode** | `ninja_mode` | Stealth abilities |
+| **Stasis** | `stasis` | Freeze in place |
+| **Swap** | `swap` | Teleport to random player |
+| **Teleport** | `teleport` | Random teleportation |
+| **Ghosts** | `ghosts` | Invisible enemies |
 
 ---
 
-## 📊 Reward Systems Breakdown
+### Health Events
 
-### 🟡 Amazing Lucky Block (Yellow)
+| Event Name | ID | Description |
+|------------|-----|-------------|
+| **Golden Health** | `golden_health` | Grants absorption hearts |
+| **Extra Hearts** | `extra_hearts` | +4 permanent hearts |
+
+---
+
+### Mob Spawn Events
+
+| Event Name | ID | Description |
+|------------|-----|-------------|
+| **Big Slime** | `big_slime` | Spawns large slime |
+| **Splitter Slime** | `splitter_slime` | Slime that splits |
+| **Random Sheep** | `random_sheep` | Colorful sheep spawn |
+| **Rideable Blaze** | `rideable_blaze` | Mount a blaze |
+| **Spawn Horse** | `spawn_horse` | Summons rideable horse |
+| **Spawn Wolf** | `spawn_wolf` | Tamed wolf appears |
+| **Wolf Pack** | `wolf_pack` | Multiple wolves |
+| **Villager Squad** | `villager_squad` | Villager allies |
+| **Zombie Squad** | `zombie_squad` | Hostile zombie group |
+
+---
+
+### Global Rule Events (Cyan Lucky Block Only)
+
+| Event Name | ID | Description | Duration |
+|------------|-----|-------------|----------|
+| **Creeper Infestation** | `creeper_infestation_rule` | Creepers spawn everywhere | Server-wide |
+| **Double Jump Boost** | `double_jump_boost` | All players can double jump | Server-wide |
+| **Projectile Boost** | `projectile_boost_rule` | Enhanced projectile speed | Server-wide |
+| **Speed Rule** | `speed_rule` | Everyone gets speed | Server-wide |
+| **Triple Health** | `triple_health_rule` | 3x max health | Server-wide |
+
+---
+
+## Reward Systems Breakdown
+
+### Amazing Lucky Block (Yellow)
 ```
 30% Weapons Pool:
 ├─ All 28 custom weapons
@@ -384,7 +384,7 @@ Lucky Blocks SkyWars is a Hypixel-style Lucky Block plugin featuring **6 differe
 
 ---
 
-### 🔴 Weaponry Lucky Block (Red)
+### Weaponry Lucky Block (Red)
 ```
 Weighted Weapon Distribution:
 ├─ 0.5% Nuclear Launch Pad (Super Rare)
@@ -402,7 +402,7 @@ Ammo Auto-Included:
 
 ---
 
-### 🟢 Insane Lucky Block (Green)
+### Insane Lucky Block (Green)
 ```
 10% Weapons Pool
 10% Armor/Utility Pool
@@ -411,7 +411,7 @@ Ammo Auto-Included:
 
 ---
 
-### 🔵 Guardian Lucky Block (Blue)
+### Guardian Lucky Block (Blue)
 ```
 85% Armor & Special Items:
 ├─ All armor pieces
@@ -430,7 +430,7 @@ Ammo Auto-Included:
 
 ---
 
-### 🟠 Wild Lucky Block (Orange)
+### Wild Lucky Block (Orange)
 ```
 20% Weapons Pool
 20% Armor/Utility Pool
@@ -439,7 +439,7 @@ Ammo Auto-Included:
 
 ---
 
-### 🔵 Global Effects Lucky Block (Cyan)
+### Global Effects Lucky Block (Cyan)
 ```
 100% Global Rule Events:
 ├─ Creeper Infestation Rule
@@ -453,7 +453,7 @@ Ammo Auto-Included:
 
 ---
 
-## 🎯 Item Amounts Reference
+## Item Amounts Reference
 
 Items that drop in specific quantities:
 
@@ -479,7 +479,7 @@ Drops 4 stacks of 64 snowballs (256 total)
 
 ---
 
-## 🔧 Technical Notes
+## Technical Notes
 
 ### Version Compatibility
 - **1.8 - 1.12:** Full support via ViaVersion/ViaBackwards
@@ -496,23 +496,20 @@ All Lucky Blocks use texture-based UUID generation to ensure proper stacking in 
 
 ---
 
-## 📸 Media Gallery
+## Media Gallery
 
 ### Lucky Blocks
-> *[Place your Lucky Block images/GIFs here]*
-
-### Items Showcase
-> *[Place your item showcase images here]*
-
-### Events Preview
-> *[Place your event GIFs here]*
+![Lucky Blocks Showcase](https://imgur.com/AVgMZgG.png)
 
 ### GUI Screenshots
-> *[Place GUI screenshots here]*
+![Custom Items GUI](https://imgur.com/k9OUEzU.png)
+
+### Events Preview
+![Events Showcase](https://imgur.com/rj5o3GB.png)
 
 ---
 
-## 💬 Support
+## Support
 
 For support, feature requests, or bug reports:
 - **Discord:** [Your Discord]
@@ -521,7 +518,7 @@ For support, feature requests, or bug reports:
 
 ---
 
-## 📜 License
+## License
 
 This plugin is **private commercial software**. All rights reserved.
 
@@ -533,7 +530,7 @@ This plugin is **private commercial software**. All rights reserved.
 
 ---
 
-## ✨ Credits
+## Credits
 
 **Developer:** Crepe  
 **Inspired by:** Hypixel SkyWars Lucky Blocks  
